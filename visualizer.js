@@ -1,6 +1,7 @@
 const canvas = document.getElementById("canvas");
 const ctx = canvas.getContext("2d");
 const startBtn = document.getElementById("startBtn");
+let name = "amaan";
 
 canvas.width = 300;
 canvas.height = 300;
